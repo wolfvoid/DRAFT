@@ -5,7 +5,7 @@ Bingyin Mei¹, NODA TAKESHI¹, Kaiqi Liu², Haoqin Hong³⁴, Yuzhuo Chen³, Wei
 ¹ Tsinghua University · ² Peking University · ³ USTC · ⁴ CityUHK · ⁵ SJTU · ⁶ UESTC · ⁷ XJTU · ⁸ ECNU<br>
 \* Corresponding author
 
-[Quick start](#quick-start) · [Architecture](#architecture) · [Results](#results) · [Training](TRAINING.md) · [Evaluation](EVALUATION.md) · [Citation](#citation)
+[DRAFT model card](https://huggingface.co/wolfvoid/DRAFT) · [DRAFT-PDI dataset card](https://huggingface.co/datasets/wolfvoid/DRAFT-PDI) · [Quick start](#quick-start) · [Architecture](#architecture) · [Results](#results) · [Training](TRAINING.md) · [Evaluation](EVALUATION.md) · [Citation](#citation)
 
 **DRAFT generates a continuous description before drawing an image.** You can inspect the description as text, edit an object or attribute, or interpolate between two descriptions while holding the image noise fixed.
 
