@@ -1,0 +1,12 @@
+torch>=2.5
+transformers>=4.48,<5
+safetensors>=0.4.5
+sentencepiece
+protobuf
+numpy
+Pillow>=10
+PyYAML
+pyarrow>=16
+sacrebleu>=2.4
+rouge-score
+huggingface_hub

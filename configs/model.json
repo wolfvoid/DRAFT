@@ -1,0 +1,18 @@
+{
+  "control_group_size": 4,
+  "decoder_final_norm": false,
+  "fourier_dim": 256,
+  "head_dim": 64,
+  "heads": 20,
+  "hidden_size": 1280,
+  "image_resolution": 512,
+  "in_channels": 3,
+  "layers": 22,
+  "max_text_length": 640,
+  "mlp_ratio": 2.7,
+  "patch_size": 16,
+  "pca_channels": 128,
+  "text_latent_dim": 1024,
+  "text_preamble_layers": 2,
+  "vocab_size": 32128
+}

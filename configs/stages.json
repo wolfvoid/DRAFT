@@ -1,0 +1,14 @@
+{
+  "sources8": ["cc12m","synthetic","dalle3","flux_reason_6m","fine_t2i","journeydb","blip3o","sharegpt4o"],
+  "sources5": {"flux_reason_6m":0.45,"fine_t2i":0.35,"journeydb":0.17,"blip3o":0.02,"sharegpt4o":0.01},
+  "stages": {
+    "shared8":{"start":0,"end":250000,"mix":"sources8"},
+    "shared5":{"start":250000,"end":350000,"mix":"sources5"},
+    "draft":{"start":350000,"end":400000,"mix":"sources5"},
+    "draft_r":{"start":350000,"end":400000,"mix":"sources5"}
+  },
+  "base":[0.28,0.07,0.43333333333333335,0.21666666666666667,0],
+  "rollout":[0.28,0.07,0.2,0.1,0.35],
+  "batch":1024,"warmup":5000,"lr":0.0001,"ema":0.9999,"clip":1.0,
+  "decay":0.05,"betas":[0.9,0.999],"eps":1e-8
+}

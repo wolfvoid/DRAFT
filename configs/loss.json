@@ -1,0 +1,38 @@
+{
+  "cfg": {
+    "image_cfg_scale": 4.0,
+    "image_condition_drop_prob": 0.1,
+    "text_condition_cfg_scale": 2.0,
+    "text_condition_drop_prob": 0.1
+  },
+  "flow": {
+    "image_a_min": 0.05,
+    "text_endpoint_eps": 0.05
+  },
+  "sc_cfg": {
+    "control_tokens": 4,
+    "enabled": true,
+    "sampling_scale": 1.0,
+    "scale_max": 5.0,
+    "scale_min": 0.5,
+    "strict_elf_four_forward": true
+  },
+  "decoder": {
+    "noise_scale": 1.0,
+    "p_mean": 0.8,
+    "p_std": 0.8,
+    "probability": 0.2
+  },
+  "self_conditioning": {
+    "probability": 0.5
+  },
+  "sampling": {
+    "text": {
+      "solver": "euler"
+    }
+  },
+  "rollout_text_sampling": {
+    "solver": "euler",
+    "steps": 8
+  }
+}
