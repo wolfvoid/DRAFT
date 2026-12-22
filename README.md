@@ -9,7 +9,7 @@ Bingyin Mei¹, Takeshi Noda¹, Kaiqi Liu², Haoqin Hong³⁴, Yuzhuo Chen³, Wei
 
 **DRAFT generates a continuous description before drawing an image.** You can inspect the description as text, edit an object or attribute, or interpolate between two descriptions while holding the image noise fixed.
 
-> This repository includes the model, training and inference code, the data pipeline and evaluation tools. See [DRAFT-PDI](https://huggingface.co/datasets/wolfvoid/DRAFT-PDI) for annotation availability and source terms. Model checkpoints remain unpublished.
+> This repository includes the model, training and inference code, the data pipeline and evaluation tools. [DRAFT-PDI](https://huggingface.co/datasets/wolfvoid/DRAFT-PDI) provides 23,614,114 annotation records across eight sources. [Download and verify the files](TRAINING.md#download-draft-pdi). Model checkpoints remain unpublished.
 
 ![21 images generated from prompts with DRAFT and DRAFT-R](assets/teaser.png)
 

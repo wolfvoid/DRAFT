@@ -4,6 +4,25 @@ The commands below assume access to authorized annotations, source images, and n
 
 Obtain images and any inherited text under each source's terms. A label row identifies one example within one source. Store each source separately. Use only approved endpoints for your licensed inputs.
 
+## Download DRAFT-PDI
+
+From the code repository root, install the requirements and download [DRAFT-PDI](https://huggingface.co/datasets/wolfvoid/DRAFT-PDI) to a separate directory. The 949 Parquet shards contain identifiers, provenance and newly generated text. The evaluation files live under `eval_prompts/`.
+
+```bash
+python3 - <<'PYTHON'
+from huggingface_hub import snapshot_download
+
+snapshot_download(
+    repo_id="wolfvoid/DRAFT-PDI",
+    repo_type="dataset",
+    local_dir="../DRAFT-hf-dataset",
+)
+PYTHON
+(cd ../DRAFT-hf-dataset && sha256sum -c SHA256SUMS)
+```
+
+For a smaller download, pass `allow_patterns=["data/synthetic/*.parquet", "eval_prompts/*.jsonl"]` to `snapshot_download` and skip the full checksum check. See the [source table](https://huggingface.co/datasets/wolfvoid/DRAFT-PDI#coverage) for the join keys. With the downloaded annotations, go directly to [Restore examples](#restore-examples).
+
 ## Generate missing fields
 
 The annotation CLI reads JSONL with sample_id and a local image path relative to the image root. Include caption for expansion and detail for condensation. For FLUX, a nonempty prompt signals a retained upstream summary. The CLI emits the new fields only. Set DRAFT_API_KEY and DRAFT_JUDGE_KEY if the two services need authentication.
@@ -34,7 +53,7 @@ python3 -m draft.prepare cache --input "$S-joined.jsonl" --images images \
   --output "cache/$S" --batch 32 --device cuda
 ```
 
-Images are center-cropped to 512 × 512. Prompt and Detail are encoded separately with no extra special tokens. EOS fills the tail while T5 masks padding. Each cache stores raw BF16 latents, token IDs, masks, keys and RGB bytes. The trainer normalizes once per channel. To reproduce all stages, obtain JourneyDB permission and construct a local cache under cache/journeydb. For JourneyDB, prepare authorized generated details in the same schema. Set S=journeydb in the join and cache commands above and supply the upstream prompts and image paths in journeydb.jsonl. A subset missing JourneyDB cannot reproduce the full mixture.
+Images are center-cropped to 512 × 512. Prompt and Detail are encoded separately with no extra special tokens. EOS fills the tail while T5 masks padding. Each cache stores raw BF16 latents, token IDs, masks, keys and RGB bytes. The trainer normalizes once per channel. To reproduce all stages, obtain JourneyDB permission and construct a local cache under cache/journeydb. The JourneyDB shards supply generated details. Set S=journeydb in the join and cache commands above and supply the upstream prompts and image paths in journeydb.jsonl. A subset missing JourneyDB cannot reproduce the full mixture.
 
 ## Train
 

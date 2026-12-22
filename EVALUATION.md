@@ -1,6 +1,6 @@
 # Evaluation recipes
 
-Image generation requires local weights. Examples that reference evaluation files assume a separately obtained evaluation suite. Neither is included in the code repository.
+Image generation requires local weights. Download the [DRAFT-PDI evaluation files](TRAINING.md#download-draft-pdi) before running the diagnostics. The validation annotations omit inherited text and restricted IDs. See the restoration instructions below.
 
 Use separate environments for third-party scorers. Fetch each benchmark, its official prompts and scorer weights under its own terms. The code repository includes no benchmark models. Generation examples assume the working directory is the code repository root.
 
