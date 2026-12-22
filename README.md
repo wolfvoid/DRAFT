@@ -1,15 +1,15 @@
 # DRAFT: Detail Representations as Flow-generated continuous Text-latents for Image Generation
 
-Bingyin Mei¹, NODA TAKESHI¹, Kaiqi Liu², Haoqin Hong³⁴, Yuzhuo Chen³, Weibang Wang¹, Yifan Dai⁵, Jun Huang⁶, Peiling Liu⁷, Jiahao Yuan⁸, Jialin Li¹*
+Bingyin Mei¹, Takeshi Noda¹, Kaiqi Liu², Haoqin Hong³⁴, Yuzhuo Chen³, Weibang Wang¹, Yifan Dai⁵, Jun Huang⁶, Peiling Liu⁷, Jiahao Yuan⁸, Jialin Li\*
 
 ¹ Tsinghua University · ² Peking University · ³ USTC · ⁴ CityUHK · ⁵ SJTU · ⁶ UESTC · ⁷ XJTU · ⁸ ECNU<br>
 \* Corresponding author
 
-[DRAFT model card](https://huggingface.co/wolfvoid/DRAFT) · [DRAFT-PDI dataset card](https://huggingface.co/datasets/wolfvoid/DRAFT-PDI) · [Quick start](#quick-start) · [Architecture](#architecture) · [Results](#results) · [Training](TRAINING.md) · [Evaluation](EVALUATION.md) · [Citation](#citation)
+[DRAFT model card](https://huggingface.co/wolfvoid/DRAFT) · [DRAFT-PDI dataset](https://huggingface.co/datasets/wolfvoid/DRAFT-PDI) · [Quick start](#quick-start) · [Architecture](#architecture) · [Results](#results) · [Training](TRAINING.md) · [Evaluation](EVALUATION.md) · [Citation](#citation)
 
 **DRAFT generates a continuous description before drawing an image.** You can inspect the description as text, edit an object or attribute, or interpolate between two descriptions while holding the image noise fixed.
 
-> This repository contains the reference code. Model weights and dataset files are not yet available for download.
+> This repository includes the model, training and inference code, the data pipeline and evaluation tools. See [DRAFT-PDI](https://huggingface.co/datasets/wolfvoid/DRAFT-PDI) for annotation availability and source terms. Model checkpoints remain unpublished.
 
 ![21 images generated from prompts with DRAFT and DRAFT-R](assets/teaser.png)
 
@@ -117,7 +117,7 @@ A license for this code and the checkpoints has not yet been specified. The upst
 ```bibtex
 @misc{mei2026draft,
   title = {{DRAFT}: Detail Representations as Flow-generated continuous Text-latents for Image Generation},
-  author = {Mei, Bingyin and {NODA TAKESHI} and Liu, Kaiqi and Hong, Haoqin and Chen, Yuzhuo and Wang, Weibang and Dai, Yifan and Huang, Jun and Liu, Peiling and Yuan, Jiahao and Li, Jialin},
+  author = {Mei, Bingyin and Noda, Takeshi and Liu, Kaiqi and Hong, Haoqin and Chen, Yuzhuo and Wang, Weibang and Dai, Yifan and Huang, Jun and Liu, Peiling and Yuan, Jiahao and Li, Jialin},
   year = {2026}
 }
 ```
