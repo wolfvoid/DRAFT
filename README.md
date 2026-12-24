@@ -1,9 +1,10 @@
 # DRAFT: Detail Representations as Flow-generated continuous Text-latents for Image Generation
 
-Bingyin Mei¹, Takeshi Noda¹, Kaiqi Liu², Haoqin Hong³⁴, Yuzhuo Chen³, Weibang Wang¹, Yifan Dai⁵, Jun Huang⁶, Peiling Liu⁷, Jiahao Yuan⁸, Jialin Li\*
+Bingyin Mei¹, Alexander Ye¹, Aziel Huang¹, Kaiqi Liu², Haoqin Hong<sup>3,4</sup>, Yuzhuo Chen³, Weibang Wang¹, Yifan Dai⁵, Jun Huang⁶, Jie Huang², Chen Gong⁷, Peiling Liu⁸, Jiahao Yuan⁹, Jialin Li
 
-¹ Tsinghua University · ² Peking University · ³ USTC · ⁴ CityUHK · ⁵ SJTU · ⁶ UESTC · ⁷ XJTU · ⁸ ECNU<br>
-\* Corresponding author
+¹ Tsinghua University · ² Peking University · ³ University of Science and Technology of China<br>
+⁴ City University of Hong Kong · ⁵ Shanghai Jiao Tong University · ⁶ University of Electronic Science and Technology of China<br>
+⁷ Fudan University · ⁸ Xi'an Jiaotong University · ⁹ East China Normal University
 
 [DRAFT model card](https://huggingface.co/wolfvoid/DRAFT) · [DRAFT-PDI dataset](https://huggingface.co/datasets/wolfvoid/DRAFT-PDI) · [Quick start](#quick-start) · [Architecture](#architecture) · [Results](#results) · [Training](TRAINING.md) · [Evaluation](EVALUATION.md) · [Citation](#citation)
 
@@ -117,7 +118,7 @@ A license for this code and the checkpoints has not yet been specified. The upst
 ```bibtex
 @misc{mei2026draft,
   title = {{DRAFT}: Detail Representations as Flow-generated continuous Text-latents for Image Generation},
-  author = {Mei, Bingyin and Noda, Takeshi and Liu, Kaiqi and Hong, Haoqin and Chen, Yuzhuo and Wang, Weibang and Dai, Yifan and Huang, Jun and Liu, Peiling and Yuan, Jiahao and Li, Jialin},
+  author = {Mei, Bingyin and Ye, Alexander and Huang, Aziel and Liu, Kaiqi and Hong, Haoqin and Chen, Yuzhuo and Wang, Weibang and Dai, Yifan and Huang, Jun and Huang, Jie and Gong, Chen and Liu, Peiling and Yuan, Jiahao and Li, Jialin},
   year = {2026}
 }
 ```
