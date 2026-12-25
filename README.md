@@ -6,7 +6,9 @@ Bingyin Mei¹, Alexander Ye¹, Aziel Huang¹, Kaiqi Liu², Haoqin Hong<sup>3,4</
 ⁴ City University of Hong Kong · ⁵ Shanghai Jiao Tong University · ⁶ University of Electronic Science and Technology of China<br>
 ⁷ Fudan University · ⁸ Xi'an Jiaotong University · ⁹ East China Normal University
 
-[DRAFT model card](https://huggingface.co/wolfvoid/DRAFT) · [DRAFT-PDI dataset](https://huggingface.co/datasets/wolfvoid/DRAFT-PDI) · [Quick start](#quick-start) · [Architecture](#architecture) · [Results](#results) · [Training](TRAINING.md) · [Evaluation](EVALUATION.md) · [Citation](#citation)
+[![arXiv](https://img.shields.io/badge/arXiv-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.40975) [![Dataset](https://img.shields.io/badge/Dataset-FFD21E?logo=huggingface&logoColor=FFD21E&labelColor=555555)](https://huggingface.co/datasets/wolfvoid/DRAFT-PDI) [![Checkpoint](https://img.shields.io/badge/Checkpoint-FFD21E?logo=huggingface&logoColor=FFD21E&labelColor=555555)](https://huggingface.co/wolfvoid/DRAFT)
+
+[Quick start](#quick-start) · [Architecture](#architecture) · [Results](#results) · [Training](TRAINING.md) · [Evaluation](EVALUATION.md) · [Citation](#citation)
 
 **DRAFT generates a continuous description before drawing an image.** You can inspect the description as text, edit an object or attribute, or interpolate between two descriptions while holding the image noise fixed.
 
@@ -119,7 +121,11 @@ A license for this code and the checkpoints has not yet been specified. The upst
 @misc{mei2026draft,
   title = {{DRAFT}: Detail Representations as Flow-generated continuous Text-latents for Image Generation},
   author = {Mei, Bingyin and Ye, Alexander and Huang, Aziel and Liu, Kaiqi and Hong, Haoqin and Chen, Yuzhuo and Wang, Weibang and Dai, Yifan and Huang, Jun and Huang, Jie and Gong, Chen and Liu, Peiling and Yuan, Jiahao and Li, Jialin},
-  year = {2026}
+  year = {2026},
+  eprint = {2612.40975},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CV},
+  url = {https://arxiv.org/abs/2612.40975}
 }
 ```
 
